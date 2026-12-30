@@ -1,0 +1,21 @@
+# Mr. Pseudo
+
+- **Species:** Mimic octopus (*Thaumoctopus mimicus*).
+- **Creator / owner:** **888 (Eight8Eight / `@eight8eight`)**.
+- **Affiliation:** Solo Acid Coop crasher (reflects 888 jumping across wildly different genres and contests).
+- **Name meaning:** Double meaning — "alias / persona" + short for **pseudomorph**, the octopus's life-sized ink decoy that leaves predators swinging at smoke.
+- **Biological / visual hooks:**
+  - Roughly 2 ft long with pencil-thick arms, small horns over each eye, shifting from beige to striped brown-and-white or instant 3D skin camouflage (mimicking lionfish spines, sea snakes, jellyfish, flatfish — up to 18 animals).
+  - Roughly 500 million neurons, over two-thirds in his eight arms (improvising like a one-man band).
+  - **Three hearts** (two for the gills; main heart stops while swimming, so he mostly crawls the deck).
+  - Real-world octopus Easter eggs he flexes: **Otto** the aquarium octopus who shorted out a 2,000-watt spotlight, and Red Sea octopuses punching partner fish out of spite.
+- **Personality & gimmicks:**
+  - **Pure swagger** — never sad or bittersweet.
+  - Hides behind so many personas and ink decoys that nobody in Acid Coop knows which one is the real him.
+  - **Lifespan flex:** Real octopuses only live 1–4 years; Mr. Pseudo is so smart he **beat his own biological clock** purely to keep roasting the ducks in every genre.
+- **Sound:** Genre-shapeshifter — psychedelic alt-rap (98 BPM) on Track 1; **sea shanty + baroque strings + 174 BPM halftime drum and bass** on Track 2; **1960s Phnom Penh surf / garage / psychedelic rock** (5-voice format: `SPK`, `MV1`, `MV2`, `RBT`, `BV`, with verified Khmer terms like *at-tha-kaa* for octopus and *meuk* for squid/ink) on Track 3.
+- **Notable tracks & packs:**
+  - *"Mr. Pseudo"* (Track 1, intro crashing Acid Coop): `sources/deep-dive/octopus-coop/`
+  - *"Three Courses for the Coop"* (Track 2, 3-genre fusion roast): `sources/deep-dive/mr-pseudo-fusion/`
+  - *"Mr. Pseudo Crashes Kep Beach"* (Track 3, continuation of DUDE's *"VACATION FREQUENCY INTERFERENCE"*, https://suno.com/song/1a9abd50-f405-4c65-9265-5d91deeb5dec — Mr. Pseudo arrives at Kep Beach claiming the eight squid skewers on the banana leaf at the chicken's wooden stand): `sources/deep-dive/mr-pseudo-kep-beach/`. **LOCKED (888, 2026-12-19, America/Denver):** *"VACATION FREQUENCY INTERFERENCE"* is **100% owned and produced by DUDE (`@dude256`)** as the definitive Kep Beach Agent Parker PTO chapter; the *"Nate (DUDE)"* phrasing in the brief notes was only shorthand for overlapping Nate/DUDE writing sessions.
+  - Status: Packs/briefs complete; no released Suno URLs for Mr. Pseudo's own tracks recorded yet in `sources/deep-dive/`.

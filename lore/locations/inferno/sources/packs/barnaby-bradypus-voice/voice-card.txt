@@ -1,0 +1,22 @@
+Character: Lord Barnaby Bradypus (Sloth — Inferno)
+Venue: Plush Hookah Lounge / The Velvet Abyss (Envy Section: Deep Sleep Suite / Treadmill Lounge)
+Default Track Title: Lord Barnaby Bradypus — Dry Solo Voice Capture
+
+Voice Blueprint:
+- Register & Range: High male tenor (E3–A4) gliding effortlessly into a pillow-soft, weightless soul-funk falsetto (B4–D5) — zero operatic sharpness so he stays distinct from Pride.
+- Phonation & Texture: Feather-light, breath-kissed, syrupy-smooth vocal folds; serene smiling guru-like warmth and mesmerizing tranquil delivery (never sad or mumbly).
+- Resonance & Articulation: Warm forward mask placement with soft rounded consonants and liquid open vowel glides (oo, ah, oh).
+- Phrasing: Hypnotic, behind-the-beat 86 BPM psychedelic-lounge pocket — unhurried spoken-word drift melting into airy falsetto holds.
+
+More Options:
+- Model: v6
+- Vocal Gender: Male
+- Duration: Auto
+- Weirdness: 28
+- Style Influence: 78
+- Variety: Off
+- Max Mode: Off
+
+Capture Workflow:
+Get Stems (Vocals) -> ... -> Create -> Make Persona (Style Persona).
+Next Lever: If Suno defaults too low in chest, add "low baritone, mid-range male vocal" to Exclude and bump Style Influence to 82.

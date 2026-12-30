@@ -1,0 +1,6 @@
+Character: Lady Vivienne Vulpes (Lust, fox — Inferno burlesque lounge; Envy section: The Whirlwind Room)
+Title: Lady Vivienne Vulpes — Dry Solo Voice Capture
+Voice: smoky low contralto, husky purring chest voice, slow swooping glides and wide lazy vibrato (the room's spin), sly half-spoken teases, brassy belts, cold sharp spoken bite on the reveal.
+Model: v6.1. Variety Off (0). Style Influence 78%. Weirdness 30%. Vocal Gender Female. Duration Auto. Max Mode Off.
+Voice save style (<250 chars): see voice-style.txt
+Capture: Get Stems (Vocals) -> ... -> Create -> Make Persona.
