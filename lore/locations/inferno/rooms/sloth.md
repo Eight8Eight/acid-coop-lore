@@ -102,7 +102,9 @@ Full lyrics, styles, and excludes as stored on Suno: [Suno archive](../sources/s
 
 ## Voice pack — Lord Barnaby Bradypus
 
-Original files: [title.txt](../sources/packs/barnaby-bradypus-voice/title.txt) · [lyrics.txt](../sources/packs/barnaby-bradypus-voice/lyrics.txt) · [style.txt](../sources/packs/barnaby-bradypus-voice/style.txt) · [exclude.txt](../sources/packs/barnaby-bradypus-voice/exclude.txt) · [voice-card.txt](../sources/packs/barnaby-bradypus-voice/voice-card.txt)
+Revised 2026-12-29 (America/Denver); replaced the Dec 28 version at 888's request.
+
+Original files: [title.txt](../sources/packs/barnaby-bradypus-voice/title.txt) · [lyrics.txt](../sources/packs/barnaby-bradypus-voice/lyrics.txt) · [style.txt](../sources/packs/barnaby-bradypus-voice/style.txt) · [exclude.txt](../sources/packs/barnaby-bradypus-voice/exclude.txt) · [voice-card.txt](../sources/packs/barnaby-bradypus-voice/voice-card.txt) · [voice-style.txt](../sources/packs/barnaby-bradypus-voice/voice-style.txt) · [voice-description.txt](../sources/packs/barnaby-bradypus-voice/voice-description.txt)
 
 <details>
 <summary>Title (verbatim)</summary>
@@ -120,7 +122,8 @@ Lord Barnaby Bradypus — Dry Solo Voice Capture
 [Intro]
 [sparse upright bass and soft felt piano]
 
-[Spoken Verse]
+[Verse]
+[drowsy smiling spoken word]
 Easy now
 Sink right back into the softest pillows you have ever seen
 Hang the Do Not Disturb plaque on the handle
@@ -136,13 +139,15 @@ Two lamps in the haze
 If the room starts to double
 You are right on time
 
-[Sung Pre-Chorus]
+[Pre-Chorus]
+[silky high tenor, sung]
 Let your shoulders drop down lo~w
 Let the heavy clock go slo~w
 Float right up above the floo~r
 Never lift a finger mo~re
 
-[Sung Chorus]
+[Chorus]
+[weightless soul-funk falsetto]
 Saw~ft as a cloud on a midnight drift
 Swee~t as the haze when the cushions lift
 You are seeing double in the golden glo~w
@@ -151,7 +156,8 @@ Stay right he~re
 Do not mo~ve
 Time dissolves in a lazy groo~ve
 
-[Spoken Bridge]
+[Bridge]
+[unhurried smiling spoken word]
 Now peek through the glass at our Deep Sleep Suite
 Plush from the outside
 Smooth as a dream
@@ -166,7 +172,8 @@ And my records turning nice and slow
 Somebody has to do the legwork
 And it certainly will not be me
 
-[Sung Outro]
+[Outro]
+[soft falsetto fading to spoken]
 Floa~t away on the pillowed ai~r
 Two soft moons and a cushioned chair
 Close your eyes and drift on by~
@@ -181,7 +188,7 @@ Lord Barnaby says goodnight
 <summary>Style (verbatim)</summary>
 
 ```text
-silky high male tenor and floating soul-funk falsetto, pillowy weightless head voice, serene smiling guru-like warmth, mesmerizing tranquil delivery, hypnotic behind-the-beat psychedelic lounge phrasing, drowsy unhurried spoken-word drift gliding into smooth airy falsetto melismas, soft rounded consonants, liquid open vowel glides, warm forward mask tone, effortless floating sustain, minimal beatnik spoken-word jazz, 86 BPM, very sparse quiet plucked upright bass and soft warm felt piano notes only, wide open midrange space around a single isolated male lead voice, strictly scripted exact lyric delivery, dry centered upfront lead vocal, even consistent vocal level, clean studio vocal, tight gate, wide dynamic headroom, analog tape warmth
+minimal beatnik spoken-word jazz, serene hypnotic psychedelic lounge warmth, very sparse quiet plucked upright bass and soft warm felt piano notes only, silky high male tenor gliding from drowsy smiling spoken-word drift into weightless pillowy soul-funk falsetto with liquid vowel glides, dry centered isolated lead vocal, clean studio tight gate, wide dynamic headroom, analog tape warmth, 86 BPM
 ```
 
 </details>
@@ -190,7 +197,7 @@ silky high male tenor and floating soul-funk falsetto, pillowy weightless head v
 <summary>Exclude (verbatim)</summary>
 
 ```text
-deep bass voice, gravelly baritone, operatic vibrato, harsh belting, shouting, strained high notes, theatrical clipping, nasal twang, sad dreary mumble, drums, percussion, full band, electric guitar, brass, heavy synths, phaser, flanger, delay, heavy reverb, vocal doubles, harmonies, backing vocals, ad-libs, brickwall limiting, digital clipping, piercing overtones, wide stereo kicks, piercing digital high-end, close mic proximity
+brickwall limiting, digital clipping, piercing overtones, wide stereo kicks, piercing digital high-end, close mic proximity, deep bass voice, gravelly baritone, drums, full band, heavy reverb
 ```
 
 </details>
@@ -210,17 +217,39 @@ Voice Blueprint:
 - Phrasing: Hypnotic, behind-the-beat 86 BPM psychedelic-lounge pocket — unhurried spoken-word drift melting into airy falsetto holds.
 
 More Options:
-- Model: v6
+- Model: v6.1
 - Vocal Gender: Male
 - Duration: Auto
 - Weirdness: 28
 - Style Influence: 78
-- Variety: Off
-- Max Mode: Off
+- Variety: Off (0)
+- Max Mode: Off (short voice capture; standard credits; Max Mode costs 2x credits)
+
+Generate notes:
+Variety: Off (0). Style Influence: 78%. Weirdness: 28%. Vocal Gender: Male. Duration: Auto. Max Mode: Off (short voice capture; standard credits, whereas Max Mode costs 2x credits and is mainly for tracks over 2 minutes, covers, or extra vocal consistency). No saved Voice/Persona attached.
 
 Capture Workflow:
 Get Stems (Vocals) -> ... -> Create -> Make Persona (Style Persona).
-Next Lever: If Suno defaults too low in chest, add "low baritone, mid-range male vocal" to Exclude and bump Style Influence to 82.
+Pronunciation: Keep "Saw~ft" (proposed fix for "Soo~ft"; not yet confirmed by a generation).
+Next Lever: If Suno defaults too low in chest, replace one existing extra Exclude term with "low baritone" (keep 2–5 extras), or bump Style Influence to 82; change one lever at a time.
+```
+
+</details>
+
+<details>
+<summary>Voice Style (verbatim)</summary>
+
+```text
+silky high male tenor, pillow-soft soul-funk falsetto, drowsy smiling drift, liquid vowel glides
+```
+
+</details>
+
+<details>
+<summary>Voice Description (verbatim)</summary>
+
+```text
+Lord Barnaby Bradypus, host of Sloth in the Inferno hookah lounge. A silky high tenor that glides into a weightless, pillow-soft soul-funk falsetto. His tone is feather-light and syrupy-smooth, with serene, smiling, guru-like warmth that is never sad or mumbly. He drifts through drowsy spoken lines behind the beat with soft rounded consonants, then melts into long liquid vowel holds, unhurried like he has all night and might forget why he started.
 ```
 
 </details>

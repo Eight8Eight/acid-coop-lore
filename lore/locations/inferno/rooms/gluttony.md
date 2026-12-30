@@ -201,7 +201,9 @@ brickwall limiting, hyper-compressed master, digital clipping, harsh sibilance, 
 
 ## Voice pack — Baron Balthazar Swine
 
-Original files: [title.txt](../sources/packs/balthazar-swine-voice/title.txt) · [lyrics.txt](../sources/packs/balthazar-swine-voice/lyrics.txt) · [style.txt](../sources/packs/balthazar-swine-voice/style.txt) · [exclude.txt](../sources/packs/balthazar-swine-voice/exclude.txt) · [voice-card.txt](../sources/packs/balthazar-swine-voice/voice-card.txt)
+Revised 2026-12-29 (America/Denver); replaced the Dec 28 version at 888's request.
+
+Original files: [title.txt](../sources/packs/balthazar-swine-voice/title.txt) · [lyrics.txt](../sources/packs/balthazar-swine-voice/lyrics.txt) · [style.txt](../sources/packs/balthazar-swine-voice/style.txt) · [exclude.txt](../sources/packs/balthazar-swine-voice/exclude.txt) · [voice-card.txt](../sources/packs/balthazar-swine-voice/voice-card.txt) · [voice-style.txt](../sources/packs/balthazar-swine-voice/voice-style.txt) · [voice-description.txt](../sources/packs/balthazar-swine-voice/voice-description.txt)
 
 <details>
 <summary>Title (verbatim)</summary>
@@ -239,8 +241,8 @@ You came for a taste and you stayed for more
 [Chorus]
 [Deep resonant bass singing]
 [Dark open vowels]
-Fill the plate till the floorboards groooan~
-Heavy as iron deep in the booone~
+Fill the plate till the floorboards groa~n
+Heavy as iron deep in the bo~ne
 Pour the dark wine and take a second round
 Every feast in Inferno weighs heavy by the pound
 Keep your fork moving till you cannot stand~
@@ -258,6 +260,18 @@ POUR IT ALL DOWN
 NO BOTTOM AND NO END
 I WAS WAITING FOR YOU
 
+[Bridge]
+[Dark upper-chest singing]
+Lift the silver dome
+The roast is still steaming
+Every guest at my table smiles with an empty plate
+I pour one more glass for the house
+Then I turn the key in the dining room door
+Stay seated
+Your next course is already carved
+I carved it while you chose your spoon
+Taste every last bite and thank your ho~st
+
 [Outro]
 [Low vocal fry]
 [Deadpan spoken]
@@ -274,7 +288,7 @@ Baron Balthazar Swine~
 <summary>Style (verbatim)</summary>
 
 ```text
-minimal beatnik spoken-word jazz, 92 BPM, B minor, very sparse quiet plucked upright bass and soft warm felt piano notes only, wide open midrange space around a single isolated male lead voice, strictly scripted exact lyric delivery, towering dramatic male bass-baritone pushed into subterranean bass, lowered larynx and raised soft palate, dark round operatic vowels, creaky low vocal fry, deadpan opulent host cadence, clean unhurried theatrical English diction with crisp percussive consonants, shifting cleanly between spoken-on-pitch recitative verses, deep resonant sung lines, and heavy chest-voice belts with raw false-fold growl at climax peaks, dry centered upfront lead vocal, even consistent vocal level, clean studio vocal, tight gate, wide dynamic headroom, analog tape warmth
+minimal beatnik spoken-word jazz, deadpan menacing and opulent, very sparse quiet plucked upright bass and soft warm felt piano, towering male bass-baritone with lowered larynx and dark round operatic vowels, creaky low vocal fry, crisp percussive spoken-on-pitch diction, deep resonant singing into heavy chest belts and raw false-fold growls, dry centered upfront lead vocal, wide dynamic headroom, analog tape warmth, 92 BPM in B minor
 ```
 
 </details>
@@ -283,7 +297,7 @@ minimal beatnik spoken-word jazz, 92 BPM, B minor, very sparse quiet plucked upr
 <summary>Exclude (verbatim)</summary>
 
 ```text
-beatboxing, vocal percussion, finger snaps, applause, ad-libs, laughing, scatting, shouting, close mic proximity, studio dialogue, wet acapella, guitar, guitar distortion, synth, pads, strings, brass, orchestra, drums, snare, hi-hats, cymbals, backing vocals, harmonies, choir, female vocals, high tenor, bright pop tenor, falsetto, nasal cartoon voice, jovial Santa voice, mid-atlantic radio crooner, rapping, hip-hop flow, heavy German accent, exaggerated rolled Rs, autotune, reverb, echo, brickwall limiting, digital clipping, piercing overtones, wide stereo kicks, piercing digital high-end, hyper-compressed master
+brickwall limiting, digital clipping, piercing overtones, wide stereo kicks, piercing digital high-end, close mic proximity, high tenor, falsetto, jovial Santa voice, drums, heavy reverb
 ```
 
 </details>
@@ -293,6 +307,43 @@ beatboxing, vocal percussion, finger snaps, applause, ad-libs, laughing, scattin
 
 ```text
 towering dramatic male bass-baritone pushed into subterranean bass, lowered larynx and raised soft palate, dark round operatic vowels, creaky low vocal fry, deadpan opulent host cadence, crisp percussive English diction, heavy chest-voice belts breaking into raw false-fold growl at peaks
+
+Character: Baron Balthazar Swine (Gluttony — Inferno)
+Default Track Title: Baron Balthazar Swine — Dry Solo Voice Capture
+
+More Options:
+- Model: v6.1
+- Vocal Gender: Male
+- Duration: Auto
+- Weirdness: 28
+- Style Influence: 78
+- Variety: Off (0)
+- Max Mode: Off (short voice capture; standard credits; Max Mode costs 2x credits)
+
+Generate notes:
+Variety: Off (0). Style Influence: 78%. Weirdness: 28%. Vocal Gender: Male. Duration: Auto. Max Mode: Off (short voice capture; standard credits, whereas Max Mode costs 2x credits and is mainly for tracks over 2 minutes, covers, or extra vocal consistency). No saved Voice/Persona attached.
+
+Capture Workflow:
+Pick the take that nails both the creaky low vocal fry and the thick chest-belt climb without thinning into a tenor or sliding into a cartoon German accent, then run Get Stems (Vocals) -> ... -> Create -> Make Persona (Style Persona).
+Next Lever: If beatboxing creeps in, swap felt piano for soft light brushed snare and remove drums from Exclude.
+```
+
+</details>
+
+<details>
+<summary>Voice Style (verbatim)</summary>
+
+```text
+towering male bass-baritone, dark round operatic vowels, creaky vocal fry, opulent deadpan menace
+```
+
+</details>
+
+<details>
+<summary>Voice Description (verbatim)</summary>
+
+```text
+Baron Balthazar Swine, host of Gluttony in the Inferno hotel-casino. A towering bass-baritone pushed down into subterranean lows, with dark round operatic vowels and a creaky vocal fry. He speaks on pitch with crisp, percussive diction, unhurried and opulent, like a host who never lets a guest leave his table light. When the feast gets going he climbs into heavy chest belts that break into a raw growl at the peaks.
 ```
 
 </details>

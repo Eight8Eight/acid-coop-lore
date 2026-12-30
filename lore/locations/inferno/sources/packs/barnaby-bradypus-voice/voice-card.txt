@@ -9,14 +9,18 @@ Voice Blueprint:
 - Phrasing: Hypnotic, behind-the-beat 86 BPM psychedelic-lounge pocket — unhurried spoken-word drift melting into airy falsetto holds.
 
 More Options:
-- Model: v6
+- Model: v6.1
 - Vocal Gender: Male
 - Duration: Auto
 - Weirdness: 28
 - Style Influence: 78
-- Variety: Off
-- Max Mode: Off
+- Variety: Off (0)
+- Max Mode: Off (short voice capture; standard credits; Max Mode costs 2x credits)
+
+Generate notes:
+Variety: Off (0). Style Influence: 78%. Weirdness: 28%. Vocal Gender: Male. Duration: Auto. Max Mode: Off (short voice capture; standard credits, whereas Max Mode costs 2x credits and is mainly for tracks over 2 minutes, covers, or extra vocal consistency). No saved Voice/Persona attached.
 
 Capture Workflow:
 Get Stems (Vocals) -> ... -> Create -> Make Persona (Style Persona).
-Next Lever: If Suno defaults too low in chest, add "low baritone, mid-range male vocal" to Exclude and bump Style Influence to 82.
+Pronunciation: Keep "Saw~ft" (proposed fix for "Soo~ft"; not yet confirmed by a generation).
+Next Lever: If Suno defaults too low in chest, replace one existing extra Exclude term with "low baritone" (keep 2–5 extras), or bump Style Influence to 82; change one lever at a time.

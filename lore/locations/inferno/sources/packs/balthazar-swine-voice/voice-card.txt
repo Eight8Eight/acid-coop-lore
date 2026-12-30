@@ -1,1 +1,20 @@
 towering dramatic male bass-baritone pushed into subterranean bass, lowered larynx and raised soft palate, dark round operatic vowels, creaky low vocal fry, deadpan opulent host cadence, crisp percussive English diction, heavy chest-voice belts breaking into raw false-fold growl at peaks
+
+Character: Baron Balthazar Swine (Gluttony — Inferno)
+Default Track Title: Baron Balthazar Swine — Dry Solo Voice Capture
+
+More Options:
+- Model: v6.1
+- Vocal Gender: Male
+- Duration: Auto
+- Weirdness: 28
+- Style Influence: 78
+- Variety: Off (0)
+- Max Mode: Off (short voice capture; standard credits; Max Mode costs 2x credits)
+
+Generate notes:
+Variety: Off (0). Style Influence: 78%. Weirdness: 28%. Vocal Gender: Male. Duration: Auto. Max Mode: Off (short voice capture; standard credits, whereas Max Mode costs 2x credits and is mainly for tracks over 2 minutes, covers, or extra vocal consistency). No saved Voice/Persona attached.
+
+Capture Workflow:
+Pick the take that nails both the creaky low vocal fry and the thick chest-belt climb without thinning into a tenor or sliding into a cartoon German accent, then run Get Stems (Vocals) -> ... -> Create -> Make Persona (Style Persona).
+Next Lever: If beatboxing creeps in, swap felt piano for soft light brushed snare and remove drums from Exclude.

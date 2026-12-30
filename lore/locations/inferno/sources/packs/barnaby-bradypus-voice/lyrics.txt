@@ -1,7 +1,8 @@
 [Intro]
 [sparse upright bass and soft felt piano]
 
-[Spoken Verse]
+[Verse]
+[drowsy smiling spoken word]
 Easy now
 Sink right back into the softest pillows you have ever seen
 Hang the Do Not Disturb plaque on the handle
@@ -17,13 +18,15 @@ Two lamps in the haze
 If the room starts to double
 You are right on time
 
-[Sung Pre-Chorus]
+[Pre-Chorus]
+[silky high tenor, sung]
 Let your shoulders drop down lo~w
 Let the heavy clock go slo~w
 Float right up above the floo~r
 Never lift a finger mo~re
 
-[Sung Chorus]
+[Chorus]
+[weightless soul-funk falsetto]
 Saw~ft as a cloud on a midnight drift
 Swee~t as the haze when the cushions lift
 You are seeing double in the golden glo~w
@@ -32,7 +35,8 @@ Stay right he~re
 Do not mo~ve
 Time dissolves in a lazy groo~ve
 
-[Spoken Bridge]
+[Bridge]
+[unhurried smiling spoken word]
 Now peek through the glass at our Deep Sleep Suite
 Plush from the outside
 Smooth as a dream
@@ -47,7 +51,8 @@ And my records turning nice and slow
 Somebody has to do the legwork
 And it certainly will not be me
 
-[Sung Outro]
+[Outro]
+[soft falsetto fading to spoken]
 Floa~t away on the pillowed ai~r
 Two soft moons and a cushioned chair
 Close your eyes and drift on by~
